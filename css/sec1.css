@@ -1,0 +1,136 @@
+.sec1{
+    width: 1076px;
+    height: 381px;
+    position: absolute;
+    top: 1150px;
+    left: 312px;
+    opacity: 1;
+}
+.sec1_ota1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.sec1_h2{
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: var(--Jaska);
+    transition: all 0.4s ease-in-out;
+    &:hover{
+        font-size: 20px;
+        transition: all 0.4s ease-in-out;
+        color: rgb(224, 12, 12);
+    }
+}
+.sec1_ota{
+    display: flex;
+    align-items: center;
+    gap: 134px;
+    justify-content: end;
+    padding-top: 87px;
+    padding-bottom: 150px;
+}
+
+.sec1_ota_h2{
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: var(--Jaska);
+    width: 196px;
+    color: var(--Jaska);
+}
+.sec1_ota_p{
+    font-family: Circe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: var(--Jaska);
+    width: 526px;
+    color: var(--Jaska);
+}
+
+.sec1_ota1_img{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 104px;
+}
+.sec1_ota1_img1{
+    width: 336px;
+    height: 240px;
+}
+.sec1_ota1_imgset{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 150px;
+}
+.sec1_ota1_btn{
+    width: 414px;
+    margin-left: 278px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 150px;
+}
+.sec1_ota1_btn1{
+    width: 163px;
+    height: 58px;
+    gap: 30px;
+    background-color: #fff;
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    border: none;
+    color: var(--Jaska);
+    &:active{
+        color: white;
+        background-color: #B59571;
+    }
+}
+.sec1_ota1_btn11{
+    width: 221px;
+    height: 58px;
+    gap: 30px;
+    background-color: #fff;
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    border: none;
+    color: var(--Jaska);
+    &:active{
+        
+        color: white;
+        background-color: #B59571;
+    }
+}
+.sec2_img{
+    margin: 0 auto;
+    width: 1000px;
+    height: 558px;
+    position: absolute;
+    top: 3157px;
+    left: 312px;
+    opacity: 1;
+    padding-bottom: 100px;
+}
+
+

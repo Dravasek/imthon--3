@@ -1,0 +1,13 @@
+.htm2_footer{
+    background-color: var(--Jaska);
+}
+.htm2_footer_nav1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer_nav1_img_htm2{
+    width: 180px;
+    padding-top: 37px;
+    padding-bottom: 42px;
+}

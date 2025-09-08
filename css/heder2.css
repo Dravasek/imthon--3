@@ -1,0 +1,48 @@
+.headerht2{
+    padding: 30px 0;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 50px;
+}
+.nav12{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 30px;
+}
+.nav1_a1{
+    font-family: Circe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: right;
+    color: var(--Jaska);
+}
+.nav23{
+    width: 1452px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 0;
+}
+.ht2_hed_nav2_a{
+    width: 131px;
+    font-family: Circe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: var(--Jaska);   
+    transition: 320ms all ease;
+    &:hover{
+        color: var(--Jaska);
+        border-bottom: 3px solid var(--Jaska);
+        padding-bottom: 5px;
+        
+
+}}

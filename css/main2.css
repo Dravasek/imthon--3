@@ -1,0 +1,88 @@
+.htm2_main2_sec1_ota{
+    width: 1296px;
+    height: 1260px;    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    
+}
+.htm2_main2_sec1_ota_card{
+    width: 306px;
+    height: 404px;
+    border: 1px solid #E5E5E5;
+}
+.htm2_main2_sec1_ota_card_img{
+    width: 304px;
+    height: 220px;
+    padding-bottom: 30px;
+}
+.htm2_main2_sec1_ota_card_h2{
+    width: 246px;
+    margin: 0 auto;
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    padding-bottom: 25px;
+    text-align: center;
+    color: var(--Jaska);
+}
+.htm2_main2_sec1_ota_card_h212{
+    width: 246px;
+    margin: 0 auto;
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    padding-bottom: 53px;
+    text-align: center;
+    color: var(--Jaska);
+}
+.htm2_main2_sec1_ota_card_minicard{
+    width: 246px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+.htm2_main2_sec1_ota_card_minicard_p{
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 120%;
+    letter-spacing: 0%; 
+    color: var(--Jaska);
+}
+.htm2_main2_sec1_ota_card_minicard_btn{
+    width: 113;
+    height: 42;
+    gap: 10px;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    background-color: var(--satoor);font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+    border: none;
+    &:active{
+        background-color: var(--Jaska);
+        color: var(--satoor);
+    }
+}
+.htm2_sec2{
+    padding-top: 150px;
+    padding-bottom: 100px;
+}

@@ -1,0 +1,25 @@
+@import url("./css/header.css");
+@import url("./css/sec1.css");
+@import url("./css/footer.css");
+@import url("./css/heder2.css");
+@import url("./css/main2.css");
+@import url("./css/footer2.css");
+@import url("./css/main3.css");
+
+
+:root {
+    --satoor: #B59571;
+    --Jaska: #333333;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.con{
+    max-width: 100%;
+    width: 83%;
+    margin: 0 auto;
+}

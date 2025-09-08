@@ -1,0 +1,70 @@
+.header{
+    background-image: url(../img/0ddf56220e66ef25220467cb6ffffa1e6e233446\ \(1\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px 0;    
+    height: 990px;
+}
+.nav1{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 50px;
+}
+.nav1_a{
+    font-family: Circe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: white;
+    transition: all 0.2s ease-in-out;
+    &:hover{
+        color: white;
+        font-size: 20px;
+        transition: all 0.2s ease-in-out;
+    }
+}
+.nav1_btn{
+    background-color: #B59571;
+    font-family: Circe;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: white;
+    width: 145px;
+    height: 42px;
+    border: none;
+    transition: all 0.2s ease-in-out;
+    &:active{
+        color: rgb(0, 0, 0);
+        font-size: 20px;
+        transition: all 0.2s ease-in-out;
+        width: 150px;
+        height: 45px;
+    }
+}
+.nav2{
+    position: relative;
+    top: -80px;
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    gap: 674px;
+    flex-direction: column;
+    width: 120px;
+    height: 1000px;
+    padding: 30px;
+}
+.nav3{
+    position: absolute;
+    top: 698px;
+    left: 422px;
+}
+.nav3_h2{
+    font-family: Circe;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+color: white;
+width: 856px;
+}

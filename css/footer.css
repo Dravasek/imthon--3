@@ -1,0 +1,18 @@
+.footer{
+    background-color: var(--Jaska);
+    padding: 34px 0;
+    height: 120px;
+}
+.footer_nav1_img{
+    width: 72.9196548461914px;
+    height: 45.9699592590332px;
+}
+.footer_nav1_p{
+    font-family: Circe;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: white;
+}
